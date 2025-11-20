@@ -1,0 +1,545 @@
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: inter_regular, fallback-inter_regular, Arial, sans-serif;
+}
+body{
+    /* background-color: rgb(182, 210, 235); */
+   
+}
+/* !header */
+.header-container{
+    /* position: fixed;
+    top: 0px; */
+}
+header{
+    background-color: whitesmoke;
+    width: 100%;
+    height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* position: fixed; */
+    top: 0px;
+    margin-bottom: 20px;
+}
+.Flipkart-logo{
+    margin-left: 100px;
+}
+.Searchbar input{
+    height: 40px;
+    width: 700px;
+    min-width: 60%;
+    border-style: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+.Searchbar input:focus{
+    outline-style: none;
+}
+.Login-Container{
+    display: flex;
+    justify-content: space-evenly;
+     min-width: 30%;
+
+}
+
+.Login-Container div{
+    display: flex;
+    gap: 20px;
+}
+/* !categories */
+.categories{
+    height: 200px;
+    width: 100%;
+    background-color:whitesmoke;   
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* margin-top: 100px; */
+    margin-bottom: 20px;
+
+    
+}
+.item1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.item2{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.item3{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.item4{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.item5{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.item6{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.item7{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.item8{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.item9{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.item10{
+       display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.Carousel{
+    margin-top: 20px;
+}
+
+/* !horizontal scrolling bar */
+
+
+    .card-container {
+      display: flex;
+      overflow-x: auto;          /* 👈 enables horizontal scroll */
+      gap: 15px;                 /* space between cards */
+      padding: 20px;
+      scroll-behavior: smooth;   /* smooth scrolling */
+    }
+
+    .card-container::-webkit-scrollbar {
+      height: 8px;              /* scrollbar height */
+    }
+
+    .card-container::-webkit-scrollbar-thumb {
+      background: #888;         /* scrollbar color */
+      border-radius: 10px;
+    }
+
+    .card {
+     display: flex;           /* prevent shrinking */
+     justify-content: center;
+     align-items: center;
+      width: 250px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 130px;
+      /* height: 160px; */
+      border-radius: 15px 15px 0 0;
+      /* object-fit: cover; */
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      color: #333;
+    }
+
+    .card p {
+      color: #666;
+      padding: 0 10px 15px;
+    }
+    /* !Sales */
+    .Sales{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        grid-template-rows: repeat(2,1fr);
+        gap: 20px 10px;
+         margin-bottom: 50px;
+
+    }
+    .Sales img{
+        height: 260px;
+        width:490px ;
+    }
+    
+    .electronics{
+        display: flex;
+        justify-content: space-evenly;
+       margin-top: 30px;
+       width: 95%;
+       margin: 45px;
+       height: 200px;
+       /* background-color: blue; */
+       gap: ;
+        
+    }
+    .ele1{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+       
+    }
+    .ele1 img{
+         height: 140px;
+        width: 100px;
+    }
+      .ele2{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+     .ele2 img{
+         height: 160px;
+        width: 100px;
+    }
+      .ele3{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+     .ele3 img{
+         height: 160px;
+        width: 100px;
+    }
+      .ele4{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+     .ele4 img{
+         height: 160px;
+        width: 100px;
+    }
+      .ele5{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+     .ele5 img{
+         height: 160px;
+        width: 100px;
+    }
+      .ele6{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+     .ele6 img{
+         height: 90px;
+        width: 150px;
+    }
+      .ele7{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+     .ele7 img{
+         height: 80px;
+        width: 150px;
+    }
+    .Scrolling-bar2 {
+        height: 200px;
+        width: 100%;
+        background-color: white;
+       
+    }
+     .Scrolling-bar2 h2{
+        margin-left: 30px;
+     }
+
+    .banners{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 150px;
+    }
+
+    /* !grids */
+
+
+        .grid1{
+            margin-top: 30px;
+            background-color:whitesmoke;
+            height: 600px;
+            width: 450px;
+            padding: 15px;
+        }
+
+
+.GridContainer{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    width: 400px;
+    height: 500px;
+    background-color: white;
+    margin :10px;
+    gap: 10px 20px;
+
+}
+.gridimage1,.gridimage2,.gridimage3,.gridimage4{
+    width: 180px;
+    height: 220px;
+    padding: 10px;
+}
+.gridheading{
+    font-weight: bold;
+}
+
+.gridlayout{
+    display: flex;
+    justify-content: space-evenly;
+}
+.gridad{
+    margin-top: 30px;
+}
+
+.banners2{
+      display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 30px;
+        margin-bottom: 20px;
+}
+
+.carousel2{
+    margin: 10px;
+   
+}
+
+.corosel2 .corosel2heading{
+    padding: 15px;
+}
+.scroll-carousel {
+  display: flex;
+  overflow-x: auto;       /* enables horizontal scroll */
+  scroll-behavior: smooth;
+  gap: 15px;              /* space between images */
+  padding: 10px;
+  background-color: #ffffff;
+  scrollbar-width: thin;  /* optional for Firefox */
+}
+
+.scroll-carousel::-webkit-scrollbar {
+  height: 8px;            /* horizontal scrollbar height */
+}
+
+.scroll-carousel::-webkit-scrollbar-thumb {
+  background-color: gray;
+  border-radius: 10px;
+}
+
+.scroll-carousel img {
+  width: 460px;           /* 👈 your required width */
+  height: 250px;          /* 👈 your required height */
+  object-fit: cover;      /* prevents image stretch */
+  border-radius: 10px;
+  flex-shrink: 0;         /* prevents shrinking */
+}
+
+/* !grid 2 */
+    .grid2{
+        margin-top: 30px;
+        background-color:whitesmoke;
+        height: 600px;
+        width: 450px;
+        padding: 15px;
+
+    }
+
+    .gridlayout2{
+    display: flex;
+    justify-content: space-evenly;
+           margin-top: 30px;
+           gap: 10px;
+
+}
+.GridContainer2{
+        display: grid;
+    grid-template-columns: repeat(2,1fr);
+    width: 400px;
+    height: 500px;
+    background-color: white;
+    margin :10px;
+  
+    gap: 10px 20px;
+}
+/* !corosel3 */
+
+.corosel3{
+    margin: 10px;
+   
+}
+.corosel3 .corosel3heading{
+    padding: 15px;
+}
+/* !furniture items */
+
+.furniture{
+    margin-top: 30px;
+}
+.Furnituretems{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   
+}
+.furnitureitem{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: start;
+    margin-top: 20px;
+       transition: transform 0.3s;
+}
+.furnitureitem:hover{
+transform: scale(1.05);
+}
+ 
+.Furnitureheading{
+    padding-left: 15px;
+}
+
+/* !furiniture2 */
+.furniture2{
+    margin-top: 30px;
+}
+.Furnituretems2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   
+}
+.furnitureitem2{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: start;
+    margin-top: 20px;
+       transition: transform 0.3s;
+}
+.furnitureitem2:hover{
+transform: scale(1.05);
+}
+ 
+.Furnitureheading2{
+    padding-left: 15px;
+}
+
+/* !mobile ads */
+
+.Mobileads{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+   row-gap: 20px;
+    padding: 20px;
+}
+
+.itemsads{
+        display: grid;
+    grid-template-columns: repeat(3,1fr);
+   row-gap: 20px;
+    padding: 20px;
+}
+.Diwali-Banner img{
+  padding: 20px;
+  
+}
+/* !footer */
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+    /* flex-direction: column; */
+    background-color: rgba(0, 0, 0, 0.895);
+    height: 300px;
+    /* color:white !important ; */
+    font-weight: bold;
+    font-size: 13px;
+    padding: 30px;
+}
+
+.About{
+    display: flex;
+    flex-direction: column;
+}
+
+ .About a{
+    color:white !important ;
+   text-decoration-line: none;
+}
+
+.Group-Companies{
+      display: flex;
+       flex-direction: column;
+}
+.Group-Companies a{
+    color:white !important ;    
+   text-decoration-line: none;
+
+}
+
+.Help{
+      display: flex;
+       flex-direction: column;
+
+}
+
+.Help a{
+
+     color:white !important ;
+   text-decoration-line: none;
+}
+
+.Consumer-Policy{
+     display: flex;
+       flex-direction: column;
+
+}
+
+.Consumer-Policy a{
+    
+     color:white !important ;
+   text-decoration-line: none;
+
+}
